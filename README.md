@@ -5,7 +5,7 @@ First-year Cybersecurity student at **State University of Information and Commun
 
 📍 Kyiv, Ukraine · 🌐 English: B2 · 🇺🇦 Ukrainian: native
 
-[LinkedIn](https://www.linkedin.com/in/your-profile) · [Credly](https://www.credly.com/users/username.7f25883b) · [TryHackMe](tryhackme.com/p/liliaihnatenko) · [Email](mailto: liliaihnatenko@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/your-profile) · [Credly](https://www.credly.com/users/username.7f25883b) · [TryHackMe](tryhackme.com/p/liliaihnatenko) · [Email](liliaihnatenko@gmail.com)
 
 ---
 
