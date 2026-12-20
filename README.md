@@ -1,21 +1,21 @@
 # Cybersecurity Portfolio
 
-Hi, I'm **[Your Name]** 👋
-First-year Cybersecurity student at **[University Name]**, Ukraine. I'm building hands-on skills toward a **SOC Analyst (Tier 1)** role and looking for an internship / trainee position.
+Hi, I'm **[Liliia]** 
+First-year Cybersecurity student at **[State University of Information and Communication Technologies]**, Ukraine. I'm building hands-on skills toward a **SOC Analyst (Tier 1)** role and looking for an internship / trainee position.
 
-📍 Kyiv, Ukraine · 🌐 English: [your level, e.g. B2] · 🇺🇦 Ukrainian: native
+📍 Kyiv, Ukraine · 🌐 English: [B2] · 🇺🇦 Ukrainian: native
 
-[LinkedIn](https://www.linkedin.com/in/your-profile) · [Credly](https://www.credly.com/users/your-username) · [TryHackMe](https://tryhackme.com/p/your-username) · [Email](mailto:your@email.com)
+[LinkedIn](https://www.linkedin.com/in/your-profile) · [Credly](https://www.credly.com/users/username.7f25883b) · [TryHackMe](tryhackme.com/p/liliaihnatenko) · [Email](mailto: liliaihnatenko@gmail.com)
 
 ---
 
-## 🎯 Goals
+## Goals
 
 - Get an internship or trainee role in a SOC / blue team
 - Build strong fundamentals in networking, Linux, Windows and log analysis
 - Document everything I learn publicly in this repository
 
-## 🛠️ Skills
+## Skills
 
 | Area | Tools / Topics | Level |
 |---|---|---|
@@ -25,17 +25,17 @@ First-year Cybersecurity student at **[University Name]**, Ukraine. I'm building
 | Frameworks | MITRE ATT&CK (basics) | Learning |
 | Other | VirtualBox, Git/GitHub | Learning |
 
-> Keep this table honest: list only what you have actually practiced. Update "Level" as you grow (Learning → Basic → Confident).
 
-## 📜 Certifications & Badges
+
+## Certifications & Badges
 
 | Name | Issuer | Date | Link |
 |---|---|---|---|
-| Junior Cybersecurity Analyst Career Path | Cisco Networking Academy | [date] | [Credly](https://www.credly.com/users/your-username) |
-| AI Literacy | IBM SkillsBuild | [date] | [Credly](https://www.credly.com/users/your-username) |
-| *(add new ones here)* | | | |
+| Junior Cybersecurity Analyst Career Path | Cisco Networking Academy | [December 03, 2026] | [December 03, 2026] | [Credly](https://www.credly.com/users/username.7f25883b) |
+| AI Literacy | IBM SkillsBuild | [October 26, 2026] | [Credly](https://www.credly.com/users/username.7f25883b) |
+| Introduction to Cybersecurity | Cisco Networking Academy | [December 12, 2023] | [Credly](https://www.credly.com/users/username.7f25883b) |
 
-## 📂 Repository structure
+## Repository structure
 
 ```
 cybersecurity-portfolio/
@@ -65,7 +65,7 @@ cybersecurity-portfolio/
 | Cyber Security 101 | Security fundamentals | 🔄 In progress | — |
 | SOC Level 1 | SIEM, phishing, incident handling | ⏳ Planned | — |
 
-> ⚠️ Write-ups describe **methodology and lessons learned**. They do not contain flags or ready-made answers, in line with platform rules.
+
 
 ## 📚 Currently learning
 
@@ -82,4 +82,3 @@ cybersecurity-portfolio/
 
 ---
 
-*This repository is a learning log. Content is for educational purposes only.*
