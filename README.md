@@ -31,7 +31,7 @@ First-year Cybersecurity student at **State University of Information and Commun
 
 | Name | Issuer | Date | Link |
 |---|---|---|---|
-| Junior Cybersecurity Analyst Career Path | Cisco Networking Academy | [December 03, 2026] | [December 03, 2026] | [Credly](https://www.credly.com/users/username.7f25883b) |
+| Junior Cybersecurity Analyst Career Path | Cisco Networking Academy | [December 03, 2026] | [Credly](https://www.credly.com/users/username.7f25883b) |
 | AI Literacy | IBM SkillsBuild | [October 26, 2026] | [Credly](https://www.credly.com/users/username.7f25883b) |
 | Introduction to Cybersecurity | Cisco Networking Academy | [December 12, 2023] | [Credly](https://www.credly.com/users/username.7f25883b) |
 
