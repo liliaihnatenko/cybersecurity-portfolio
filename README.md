@@ -1,6 +1,7 @@
 # Cybersecurity Portfolio
 
 Hi, I'm **Liliia** 
+
 First-year Cybersecurity student at **State University of Information and Communication Technologies**, Ukraine. I'm building hands-on skills toward a **SOC Analyst (Tier 1)** role and looking for an internship / trainee position.
 
 📍 Kyiv, Ukraine · 🌐 English: B2 · 🇺🇦 Ukrainian: native
